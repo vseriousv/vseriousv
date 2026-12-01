@@ -36,7 +36,7 @@ More projects are on the way. I'll add them here and write about each one.
 
 ### What I Write About
 
-I run a [Telegram channel](https://t.me/gavrilovlog) about software architecture: real decisions from real projects, engineering analogies, and honest failures. No tutorials, no fluff.
+I run a [Telegram channel](https://t.me/gavrilovlog) about software architecture: real decisions from real projects, engineering analogies, and honest failures.
 
 ### Stack
 
