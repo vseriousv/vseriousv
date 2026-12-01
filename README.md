@@ -1,29 +1,42 @@
-![kirill_s_gavr GitHub Banner](./assets/banner-github.png)
+![Kirill Gavrilov — engineer building products solo with AI](./assets/banner-github.png)
+
 ## Hi, I'm Kirill Gavrilov
 
-I'm an engineer. I love technology of any kind.
-
-I've been CTO of one of the world's top-5 centralized crypto exchanges, CTO at Rivo.xyz (one-click DeFi investing), and Lead Backend at multiple Web3 projects on Waves blockchain. Worked as Lead Engineering at GetBlock.io — blockchain node infrastructure provider.
-
-Built AlmazVPN — a Telegram-based VPN service that grew into a B2B solution. Sold 90% of the project and continued as CTO.
-
-In 2024 I left employment and chose entrepreneurship. Now I build products alone. With AI.
+I'm an engineer. In 2024 I left employment and chose entrepreneurship. Now I build products alone, with AI.
 
 I believe software architecture is the last skill AI won't replace. AI can write code, but it can't decide how systems should talk to each other, where data should live, or what to do when everything falls apart at 3 AM.
 
-That's what I'm focused on: architecture decisions in the age of vibe coding.
+That's my focus: architecture decisions in the age of vibe coding.
 
 ### What I'm Building
 
-**MindPost** — content automation platform. 5 microservices, Event-Driven Architecture, built from scratch with AI.
+| Project | What it is |
+|---|---|
+| [**Inero**](https://inero.ai) | AI research and content studio for creators: audit any public channel, see what works and what doesn't, then create posts, images and video in its voice. Coming soon. |
+| [**Inero Movie**](https://movie.inero.ai) | Record it, your agent cuts it, post the reel. |
+| [**iGuard VPN**](https://iguard.one) | Fast, private VPN for work, travel and everyday life, with servers in 60+ countries. |
 
-**DzinDzon** — mobile video calls app with real-time communication.
+### Open Source
 
-**Payment System** — universal payment infrastructure for all my projects. 6 Go microservices communicating through NATS, zero direct dependencies between services.
+| Repository | What it is |
+|---|---|
+| [**vibe-saas-template**](https://github.com/vseriousv/vibe-saas-template) | A starting point for a SaaS built by one person through Claude Code. Pick a backend, a web framework and a cloud; get that stack plus the rules, agents and skills that keep an AI-driven codebase coherent as it grows. |
+| [**blockchainkeys**](https://github.com/vseriousv/blockchainkeys) | Go library that generates private keys, public keys and addresses for Ethereum, Tron and Waves. |
+| [**diffiehellman**](https://github.com/vseriousv/diffiehellman) | Go library for Diffie-Hellman key exchange: derive a shared transport key, then encrypt and decrypt messages with it. |
+
+More projects are on the way. I'll add them here and write about each one.
+
+### Background
+
+- CTO of one of the world's top-5 centralized crypto exchanges
+- CTO at Rivo.xyz, one-click DeFi investing
+- Lead Engineer at GetBlock.io, a blockchain node infrastructure provider
+- Lead Backend Engineer on several Web3 projects on the Waves blockchain
+- Built AlmazVPN, a Telegram-based VPN service that grew into a B2B solution; sold 90% of the project and stayed on as CTO
 
 ### What I Write About
 
-I run a Telegram channel about Software Architecture — real decisions from real projects, engineering analogies, and honest failures. No tutorials, no fluff.
+I run a [Telegram channel](https://t.me/gavrilovlog) about software architecture: real decisions from real projects, engineering analogies, and honest failures. No tutorials, no fluff.
 
 ### Stack
 
@@ -31,4 +44,4 @@ Go · TypeScript · Next.js · PostgreSQL · Redis · NATS · Docker · Kubernet
 
 ### Connect
 
-[Telegram](https://t.me/gavrilovlog) ・ [Instagram](https://www.instagram.com/kirill_s_gavr/) ・ [YouTube](https://www.youtube.com/@kirill_s_gavr) ・ [Threads](https://www.threads.net/@kirill_s_gavr) ・ [LinkedIn](https://www.linkedin.com/in/kirill-s-gavr) ・ [X](https://x.com/gavrilovlog)
+[Telegram](https://t.me/gavrilovlog) · [Instagram](https://www.instagram.com/kirill_s_gavr/) · [YouTube](https://www.youtube.com/@kirill_s_gavr) · [Threads](https://www.threads.net/@kirill_s_gavr) · [LinkedIn](https://www.linkedin.com/in/kirill-s-gavr) · [X](https://x.com/gavrilovlog)
